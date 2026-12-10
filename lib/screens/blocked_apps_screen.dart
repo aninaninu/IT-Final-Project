@@ -33,7 +33,7 @@ class _BlockedAppsScreenState extends State<BlockedAppsScreen> {
   // READ: Load saved apps when screen starts or refreshes
   Future<void> _loadApps() async {
     final prefs = await SharedPreferences.getInstance();
-    final String? appsJson = prefs.getString('blocked_apps_list');
+    final String? appsJson = prefs.getString('bloc ked_apps_list');
     if (appsJson != null) {
       final List<dynamic> decoded = jsonDecode(appsJson);
       setState(() {

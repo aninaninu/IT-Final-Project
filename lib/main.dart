@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import 'screens/home_screen.dart';
@@ -20,12 +19,14 @@ class SummerQuestApp extends StatelessWidget {
         useMaterial3: true,
         scaffoldBackgroundColor: AppColors.cream,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: AppColors.darkGreen,
+          seedColor: AppColors.oceanBlue,
+          primary: AppColors.oceanBlue,
+          secondary: AppColors.sunsetOrange,
           surface: AppColors.cream,
         ),
         appBarTheme: const AppBarTheme(
           backgroundColor: AppColors.cream,
-          foregroundColor: AppColors.darkGreen,
+          foregroundColor: AppColors.maroon,
           elevation: 0,
           centerTitle: true,
         ),
@@ -34,17 +35,18 @@ class SummerQuestApp extends StatelessWidget {
           elevation: 0,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
+            side: const BorderSide(color: AppColors.sand, width: 1.5),
           ),
         ),
         filledButtonTheme: FilledButtonThemeData(
           style: FilledButton.styleFrom(
-            backgroundColor: AppColors.darkGreen,
+            backgroundColor: AppColors.sunsetOrange,
             foregroundColor: AppColors.white,
           ),
         ),
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
-            backgroundColor: AppColors.darkGreen,
+            backgroundColor: AppColors.oceanBlue,
             foregroundColor: AppColors.white,
           ),
         ),

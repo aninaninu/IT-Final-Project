@@ -22,11 +22,11 @@ class CompletedQuestsScreen extends StatelessWidget {
             'Your Achievements',
             style: TextStyle(
               fontSize: 22,
-              fontWeight: FontWeight.bold,
-              color: AppColors.darkGreen,
+              fontWeight: FontWeight.w900,
+              color: AppColors.maroon,
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           const Text(
             'Look how far you have come!',
             style: TextStyle(color: AppColors.gray),
@@ -37,20 +37,39 @@ class CompletedQuestsScreen extends StatelessWidget {
               color: AppColors.white,
               margin: const EdgeInsets.only(bottom: 12),
               child: ListTile(
-                leading: const CircleAvatar(
-                  backgroundColor: AppColors.sageGreen,
-                  child: Icon(Icons.check_circle, color: AppColors.darkGreen),
+                leading: CircleAvatar(
+                  backgroundColor: AppColors.skyBlue.withAlpha(70),
+                  child: const Icon(
+                    Icons.check_circle_rounded,
+                    color: AppColors.oceanBlue,
+                  ),
                 ),
                 title: Text(
                   quest['title']!,
-                  style: const TextStyle(fontWeight: FontWeight.bold),
-                ),
-                subtitle: Text(quest['date']!),
-                trailing: Text(
-                  '+${quest['xp']}',
                   style: const TextStyle(
-                    color: AppColors.gold,
                     fontWeight: FontWeight.bold,
+                    color: AppColors.maroon,
+                  ),
+                ),
+                subtitle: Text(
+                  quest['date']!,
+                  style: const TextStyle(color: AppColors.gray),
+                ),
+                trailing: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 4,
+                  ),
+                  decoration: BoxDecoration(
+                    color: AppColors.sunYellow.withAlpha(75),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Text(
+                    '+${quest['xp']}',
+                    style: const TextStyle(
+                      color: AppColors.maroon,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                 ),
               ),
@@ -61,3 +80,4 @@ class CompletedQuestsScreen extends StatelessWidget {
     );
   }
 }
+

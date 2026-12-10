@@ -18,16 +18,18 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.cream,
-      appBar: AppBar(title: const Text('Settings')),
+      appBar: AppBar(
+        title: const Text('Settings'),
+      ),
       body: ListView(
-        padding: const EdgeInsets.all(18),
+        padding: const EdgeInsets.all(16),
         children: [
           const Text(
             'Preferences',
             style: TextStyle(
               fontSize: 22,
               fontWeight: FontWeight.bold,
-              color: AppColors.darkGreen,
+              color: AppColors.maroon,
             ),
           ),
           const SizedBox(height: 16),
@@ -36,40 +38,62 @@ class _SettingsScreenState extends State<SettingsScreen> {
             child: Column(
               children: [
                 SwitchListTile(
-                  secondary: const Icon(Icons.notifications_outlined),
-                  title: const Text('Notifications'),
+                  secondary: const Icon(
+                    Icons.notifications_outlined,
+                    color: AppColors.oceanBlue,
+                  ),
+                  title: const Text(
+                    'Notifications',
+                    style: TextStyle(
+                      color: AppColors.maroon,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                  activeThumbColor: AppColors.sunsetOrange,
                   value: notifications,
                   onChanged: (value) {
                     setState(() => notifications = value);
                   },
                 ),
-                const Divider(height: 1),
+                const Divider(height: 1, color: AppColors.sand),
                 SwitchListTile(
-                  secondary: const Icon(Icons.volume_up_outlined),
-                  title: const Text('Sound Effects'),
+                  secondary: const Icon(
+                    Icons.volume_up_outlined,
+                    color: AppColors.oceanBlue,
+                  ),
+                  title: const Text(
+                    'Sound Effects',
+                    style: TextStyle(
+                      color: AppColors.maroon,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                  activeThumbColor: AppColors.sunsetOrange,
                   value: soundEffects,
                   onChanged: (value) {
                     setState(() => soundEffects = value);
                   },
                 ),
-                const Divider(height: 1),
+                const Divider(height: 1, color: AppColors.sand),
                 SwitchListTile(
-                  secondary: const Icon(Icons.dark_mode_outlined),
-                  title: const Text('Dark Mode'),
+                  secondary: const Icon(
+                    Icons.dark_mode_outlined,
+                    color: AppColors.oceanBlue,
+                  ),
+                  title: const Text(
+                    'Dark Mode',
+                    style: TextStyle(
+                      color: AppColors.maroon,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                  activeThumbColor: AppColors.sunsetOrange,
                   value: darkMode,
                   onChanged: (value) {
                     setState(() => darkMode = value);
                   },
                 ),
               ],
-            ),
-          ),
-          const SizedBox(height: 20),
-          const Card(
-            child: ListTile(
-              leading: Icon(Icons.info_outline),
-              title: Text('About Summer Quest'),
-              subtitle: Text('Version 1.0.0 - School Project'),
             ),
           ),
         ],
